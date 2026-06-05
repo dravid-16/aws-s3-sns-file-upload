@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AWS File Upload</title>
+</head>
+<body>
+
+<h2>Upload File to S3</h2>
+
+<form action="upload.php" method="post" enctype="multipart/form-data">
+    <input type="file" name="file">
+    <br><br>
+    <button type="submit">Upload</button>
+</form>
+
+</body>
+</html>
